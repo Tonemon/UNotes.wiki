@@ -1,1 +1,2 @@
-Welcome to the UNotes wiki! At the moment there is not much to see here...
+Welcome to the UNotes wiki! At the moment there is not much to see here...<br><br>
+Go to the [Screenshots](https://github.com/Tonemon/UNotes/wiki/Screenshots) page to view more screenshots of my website.
